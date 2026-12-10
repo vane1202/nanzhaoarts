@@ -578,7 +578,7 @@ def category_body(page, cats):
         f'<img src="{img}" width="{w}" height="{h}" fetchpriority="high" alt="{alt}"></div>\n'
         f'<div class="btns"><a class="btn fill" href="/contact">諮詢訂製</a></div>\n'
         f'</div></header>\n'
-        f'{gallery_sec}{scene_sec}{points_sec}{process_sec}{faq_sec}{bottom_sec}'
+        f'{gallery_sec}{points_sec}{process_sec}{faq_sec}{bottom_sec}'  # 應用場景 section removed 2026-12-10 per owner request
         f'</main>\n'
     )
 
